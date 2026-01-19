@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ejercicio 1</title>
+    <link rel="stylesheet" href="/static/css/estilos.css">
+</head>
+<body>
+    <div class="caja-formulario">
+        <h2>Ejercicio 1: Notas</h2>
+        <form method="POST">
+            <label>Nota 1:</label>
+            <input type="number" name="nota1" min="10" max="70" required>
+            <br>
+            <label>Nota 2:</label>
+            <input type="number" name="nota2" min="10" max="70" required>
+            <br>
+            <label>Nota 3:</label>
+            <input type="number" name="nota3" min="10" max="70" required>
+            <br>
+            <label>Asistencia (%):</label>
+            <input type="number" name="asistencia" min="0" max="100" required>
+            <br>
+            <button type="submit">Calcular</button>
+        </form>
+
+        {% if calculado %}
+        <div class="resultado">
+            <p>Promedio: {{ promedio }}</p>
+            <p>Estado: <strong>{{ resultado }}</strong></p>
+        </div>
+        {% endif %}
+
+        <a href="/" class="volver">Volver al Inicio</a>
+    </div>
+</body>
+</html>

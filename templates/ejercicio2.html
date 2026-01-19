@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ejercicio 2</title>
+    <link rel="stylesheet" href="/static/css/estilos.css">
+</head>
+<body>
+    <div class="caja-formulario">
+        <h2>Ejercicio 2: Nombres</h2>
+        <form method="POST">
+            <label>Nombre 1:</label>
+            <input type="text" name="nombre1" required>
+            <br>
+            <label>Nombre 2:</label>
+            <input type="text" name="nombre2" required>
+            <br>
+            <label>Nombre 3:</label>
+            <input type="text" name="nombre3" required>
+            <br>
+            <button type="submit">Enviar</button>
+        </form>
+
+        {% if calculado %}
+        <div class="resultado">
+            <p>El nombre más largo es: <strong>{{ nombre }}</strong></p>
+            <p>Tiene: <strong>{{ longitud }}</strong> caracteres.</p>
+        </div>
+        {% endif %}
+
+        <a href="/" class="volver">Volver al Inicio</a>
+    </div>
+</body>
+</html>
