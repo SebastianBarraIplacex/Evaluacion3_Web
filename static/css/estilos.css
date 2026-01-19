@@ -1,0 +1,86 @@
+/* --- ESTILOS GENERALES DEL CUERPO --- */
+body {
+    /* Usamos la fuente estandar del sistema (Arial) */
+    font-family: Arial, sans-serif;
+    
+    /* Color de fondo gris claro */
+    background-color: #dddfe4;
+    text-align: center; /* Centramos todo el texto */
+    padding-top: 50px; 
+}
+
+/* --- CAJAS CONTENEDORAS (TARJETAS) --- */
+.caja-principal, .caja-formulario {
+    background: rgb(255, 255, 255); /* Fondo blanco */
+    width: 400px; /* Ancho fijo */
+    margin: 0 auto; /* Centrado horizontal */
+    padding: 30px; 
+    border-radius: 10px; /* Bordes redondeados */
+    
+    /* Sombra suave (bordes) */
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.37);
+}
+
+/* --- TÍTULOS --- */
+h1, h2, h3 {
+    color: #000000; /* Negro */
+}
+
+/* --- CAMPOS DE TEXTO (INPUTS) --- */
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0; 
+    border: 1px solid #ccc; 
+    border-radius: 5px; 
+}
+
+/* --- BOTONES (AZULES) (ejercicio 1 y 2) --- */
+button, .boton {
+    /* Color AZUL solicitado */
+    background-color: #0b6acf; 
+    color: rgb(255, 255, 255); /* Texto blanco */
+    
+    padding: 12px 25px; 
+    border: none; 
+    border-radius: 5px; 
+    cursor: pointer; /* Manito al pasar el mouse */
+    
+    text-decoration: none; 
+    display: inline-block; 
+    margin: 10px;
+    font-size: 16px;
+    font-weight: bold; 
+    transition: background 0.3s; 
+}
+
+/* --- EFECTO AL PASAR EL MOUSE POR EL BOTÓN --- */
+button:hover, .boton:hover {
+    /* Azul más oscuro al pasar el mouse */
+    background-color: #014083; 
+}
+
+/* --- CAJA DE RESULTADOS --- */
+.resultado {
+    background-color: #e3f2fd; /* Fondo azul  fondo cuadro resultado */
+    border: 1px solid #90caf9; /* Marco */
+    color: #0d47a1; /* Texto  */
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+
+/* --- ENLACE DE VOLVER --- */
+.volver {
+    display: block;
+    margin-top: 20px;
+    color: #a7a7a7; /* Gris */
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* --- CAMBIO COLOR AL SELECCIONAR VOLVER ---*/
+.volver:hover {
+    color: #000; 
+    text-decoration: underline;
+}
